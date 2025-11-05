@@ -48,8 +48,8 @@ The detector script currently flags the following activities:
 
 2.  **Clone the repository (or download files):**
     ```bash
-    git clone [https://github.com/your-username/Python-Insider-Threat-Detector.git](https://github.com/your-username/Python-Insider-Threat-Detector.git)
-    cd Python-Insider-Threat-Detector
+    git clone [https://github.com/JasonFerns2507/Insider-Threat-Detector.git](https://github.com/JasonFerns2507/Insider-Threat-Detector.git)
+    cd Insider-Threat-Detector
     ```
 
 3.  **Set up a virtual environment (Recommended):**
